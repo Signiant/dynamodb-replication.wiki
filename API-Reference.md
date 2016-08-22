@@ -15,10 +15,8 @@
 
 * **Response**
   * **Code:** 200
-  * **Content:** { items: [ { tableName: "SampleTable", 
-  **items**  
-  Array containing the contents of each table entry in the replication controller
-  _Type:_ Array of Objects
+  * **Content:** `{ items: [ { tableName: "SampleTable", "step": "VALIDATING_REPLICA", "state": "IN_PROGRESS" } ] }`
+    
 
 ## Add Replication
 
@@ -55,3 +53,23 @@
 * **Response Elements**
 
   None
+
+# Prefixes
+
+## List Prefixes
+
+* **URL**
+
+  /prefixes
+
+* **Method**
+
+  `GET`
+
+* **Request Parameters**
+
+  None
+
+* **Response**
+  * **Code:** 200
+  * **Content:** `{ items: [ { prefix: "PRE" } ] }`
