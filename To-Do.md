@@ -1,1 +1,5 @@
-Todo
+List of future tasks (out of the scope for v1) 
+* Built in (serverless?) table data copy
+* Table consistency monitoring
+* Replicate configuration changes (capacity, indexes, etc.)
+* Change directions (swap replica and master regions)
