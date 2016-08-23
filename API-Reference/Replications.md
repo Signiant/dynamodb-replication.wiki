@@ -1,5 +1,3 @@
-## Replications
-
 Get replications
 --------------------
 ```shell
