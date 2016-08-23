@@ -1,6 +1,10 @@
 ## Table of Contents
 - [Home](https://github.com/Signiant/dynamodb-replication/wiki/)
 - [Design](https://github.com/Signiant/dynamodb-replication/wiki/Design)
+  - [Replicator](https://github.com/Signiant/dynamodb-replication/wiki/Design-Replicator)
+  - [Controller](https://github.com/Signiant/dynamodb-replication/wiki/Design-Controller)
+  - [Watcher](https://github.com/Signiant/dynamodb-replication/wiki/Design-Watcher)
+  - [API](https://github.com/Signiant/dynamodb-replication/wiki/Design-API)
 - [API](https://github.com/Signiant/dynamodb-replication/wiki/API)
   - [Replications](https://github.com/Signiant/dynamodb-replication/wiki/API-Replications)
   - [Prefixes](https://github.com/Signiant/dynamodb-replication/wiki/API-Prefixes)
