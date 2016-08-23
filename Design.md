@@ -10,4 +10,8 @@ Each component is located within its own directory, with each .js file represent
 The controller component is responsible for managing replications.  
 # Watcher [-](https://github.com/Signiant/dynamodb-replication/tree/master/lambda/watcher)
 
+## Alarm [-]()
+
+## Prefix [-]()
+
 # API [-](https://github.com/Signiant/dynamodb-replication/tree/master/lambda/api)
