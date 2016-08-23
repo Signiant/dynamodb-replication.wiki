@@ -1,7 +1,3 @@
-
-
-## Prefixes
-
 Get Prefixes
 -------------
 ```shell
