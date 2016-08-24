@@ -4,7 +4,7 @@ The replicator component contains the core logic for cross region replication.  
 ![Replication Diagram](https://raw.githubusercontent.com/wiki/Signiant/dynamodb-replication/img/Replication.png)
 
 ## Functions
-### index.js&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;&nbsp;[\[src\]](https://github.com/Signiant/dynamodb-replication/blob/master/lambda/replicator/index.js)
+### Replicator Function &nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;&nbsp; index.js &nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;&nbsp; [\[src\]](https://github.com/Signiant/dynamodb-replication/blob/master/lambda/replicator/index.js)
 
 
-### metrics.js&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;&nbsp;[\[src\]](https://github.com/Signiant/dynamodb-replication/blob/master/lambda/replicator/metrics.js)
+### Metrics Function &nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;&nbsp; metrics.js &nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;&nbsp; [\[src\]](https://github.com/Signiant/dynamodb-replication/blob/master/lambda/replicator/metrics.js)
