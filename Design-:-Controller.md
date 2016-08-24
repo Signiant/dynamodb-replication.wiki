@@ -3,7 +3,7 @@ The Controller component is responsible for tracking which tables are being repl
 ## Diagram
 
 ## Component Logic
-Each replication is represented by a row in the controller DynamoDB table, identified by the name of the replicated table. 
+The controller DynamoDB table holds entries for each replication, identified by the name of the replicated table.  entry  by a row in the controller DynamoDB table, identified by the name of the replicated table. 
 
 Steps:
 * *VALIDATE_SOURCE*
@@ -13,10 +13,18 @@ Steps:
 * *REPLICATING* *
 * *STOP_REPLICATION*  
 
+States:
+* *PENDING*
+* *IN_PROGRESS*
+* *COMPLETE*
+* *FAILED*
+* *ACTIVE* *
+
 ## Functions  
 
 ### Controller &nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;&nbsp; [\[src\]](https://github.com/Signiant/dynamodb-replication/blob/master/lambda/controller/index.js)  
-The controller function will be invoked whenever an item is added, removed, or modified in the controller DynamoDB table.
+The controller function will be invoked whenever an item is added, removed, or modified in the controller DynamoDB table, and acts depending on the values of the step and state fields in the new image.  
+
 ### Validate Source &nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;&nbsp; [\[src\]](https://github.com/Signiant/dynamodb-replication/blob/master/lambda/controller/validate-source/index.js)  
 The validate source function checks to see if the source table is configured properly for replication.  
 To be considered valid, the source table match must:  
