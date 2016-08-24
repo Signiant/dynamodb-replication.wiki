@@ -8,3 +8,7 @@ Functions:
 
 ### index.js
 [\[src\]](https://github.com/Signiant/dynamodb-replication/blob/master/lambda/replicator/index.js)
+
+
+### metrics.js
+[\[src\]](https://github.com/Signiant/dynamodb-replication/blob/master/lambda/replicator/index.js)
