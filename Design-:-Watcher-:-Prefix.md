@@ -4,3 +4,4 @@ The watcher prefix component is responsible
 ![Watcher Prefix Create/Remove Diagram](https://raw.githubusercontent.com/wiki/Signiant/dynamodb-replication/img/WatcherPrefix.png)
 
 ### Init Function
+![Watcher Prefix Init Diagram](https://raw.githubusercontent.com/wiki/Signiant/dynamodb-replication/img/WatcherPrefixInit.png)
