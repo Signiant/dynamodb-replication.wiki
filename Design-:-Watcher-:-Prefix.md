@@ -1,7 +1,7 @@
 The watcher prefix component is responsible 
 ## Diagram
 ### Create and Remove Functions
-![Watcher Prefix Create/Remove Diagram](https://raw.githubusercontent.com/wiki/Signiant/dynamodb-replication/img/WatcherPrefix.png)
+![Watcher Prefix Create/Remove Diagram](https://raw.githubusercontent.com/wiki/Signiant/dynamodb-replication/img/WatcherPrefixCD.png)
 
 ### Init Function
 ![Watcher Prefix Init Diagram](https://raw.githubusercontent.com/wiki/Signiant/dynamodb-replication/img/WatcherPrefixInit.png)
