@@ -1,1 +1,1 @@
-TODO
+![](https://raw.githubusercontent.com/wiki/Signiant/dynamodb-replication/img/Replication.png)
