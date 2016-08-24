@@ -5,5 +5,5 @@ Functions:
 ## Diagram
 ![Replication Diagram](https://raw.githubusercontent.com/wiki/Signiant/dynamodb-replication/img/Replication.png)
 
-### index.js
+###index.js
  [\[src\]](https://github.com/Signiant/dynamodb-replication/blob/master/lambda/replicator/index.js)
