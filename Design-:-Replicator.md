@@ -1,4 +1,4 @@
-__The replicator component contains the core logic for cross region replication.  It consists of two lambda functions.  
+The replicator component contains the core logic for cross region replication.  It consists of two lambda functions.  
 Functions: 
 * [index.js](#indexjs)  
 * [metrics.js](#metricsjs)
