@@ -12,3 +12,4 @@ The watcher prefix component is responsible
 ### Delete &nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;&nbsp; [\[src\]](https://github.com/Signiant/dynamodb-replication/blob/master/lambda/watcher/prefix/delete.js) 
 
 ### Init &nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;&nbsp; [\[src\]](https://github.com/Signiant/dynamodb-replication/blob/master/lambda/watcher/prefix/init.js) 
+The init function is run whenever a new prefix is added to the prefix table. It will find all existing tables matching the new prefix.  For each prefixed table, the init function constructs and posts a custom CloudWatch event to be picked up by the Create function.
