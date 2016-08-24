@@ -1,9 +1,9 @@
-The replicator component contains the core logic for cross region replication.  It consists of two lambda functions.  
+__The replicator component contains the core logic for cross region replication.  It consists of two lambda functions.  
 Functions: 
-* [index.js](#indexjs)  
+* [index.js](.#index.js)  
 
 ## Diagram
 ![Replication Diagram](https://raw.githubusercontent.com/wiki/Signiant/dynamodb-replication/img/Replication.png)
 
-###indexjs
+###index.js
  [\[src\]](https://github.com/Signiant/dynamodb-replication/blob/master/lambda/replicator/index.js)
