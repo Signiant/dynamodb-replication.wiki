@@ -5,3 +5,8 @@ The watcher prefix component is responsible
 
 ### Init Function
 ![Watcher Prefix Init Diagram](https://raw.githubusercontent.com/wiki/Signiant/dynamodb-replication/img/WatcherPrefixInit.png)
+
+## Functions 
+### Create &nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;&nbsp; [\[src\]](https://github.com/Signiant/dynamodb-replication/blob/master/lambda/watcher/prefix/create.js) 
+
+### Remove
