@@ -1,11 +1,11 @@
-The replicator component contains the core logic for cross region replication.  It consists of two lambda functions.  
+The replicator component contains the core logic for the replication of DynamoDB table data across regions.  It consists of two lambda functions.  
 
 ## Diagram
 ![Replication Diagram](https://raw.githubusercontent.com/wiki/Signiant/dynamodb-replication/img/Replication.png)
 
 ## Functions
 ### Replicator Function &nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;&nbsp; [\[src\]](https://github.com/Signiant/dynamodb-replication/blob/master/lambda/replicator/index.js)
-The replicator function handles the actual replication of table data between regions.  An event source mapping is added to the lambda function for each source table, connecting the function to the table's stream.  In order for a table to be replicated, its stream must be enabled with a view type of NEW_AND_OLD_IMAGES.  The lambda function reads events from the stream in batches of 25 and writes them to the replica table.  If any requests are throttled, they are retried with an exponential backoff.  If all records cannot be process before the timeout, or a non-retryable error is encountered, the function will fail to ensure that no records are missed or skipped.
+The replicator function handles the actual replication of table data between regions.  An event source mapping is added to the lambda function for each source table, connecting the function to the table's stream.  In order for a DynamoDB table to be replicated, it must have streams enabled with a view type of NEW_AND_OLD_IMAGES.  The lambda function reads events from the stream in batches of 25 and writes them to the replica table.  If any requests are throttled, they are retried with an exponential backoff.  If all records cannot be process before the timeout, or a non-retryable error is encountered, the function will fail to ensure that no records are missed or skipped.
 
 The following replication metrics are written to the logs:  
 * __MinutesBehindRecord__ - The difference (in minutes) between the stream record's ApproximateCreationDateTime and the time of replication.
