@@ -4,6 +4,8 @@
   - [Replicator](https://github.com/Signiant/dynamodb-replication/wiki/Design-:-Replicator)
   - [Controller](https://github.com/Signiant/dynamodb-replication/wiki/Design-:-Controller)
   - [Watcher](https://github.com/Signiant/dynamodb-replication/wiki/Design-:-Watcher)
+    - [Prefix](https://github.com/Signiant/dynamodb-replication/wiki/Design-:-Watcher-:-Prefix)
+    - [Alarm](https://github.com/Signiant/dynamodb-replication/wiki/Design-:-Watcher-:-Alarm)
   - [API](https://github.com/Signiant/dynamodb-replication/wiki/Design-:-API)
 - [API](https://github.com/Signiant/dynamodb-replication/wiki/API)
   - [Replications](https://github.com/Signiant/dynamodb-replication/wiki/API-:-Replications)
