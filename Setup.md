@@ -1,4 +1,4 @@
-The replication solution is deployed to AWS using CloudFormation.  A CloudFormation preprocessor is used to minify the lambda function source code and inject it into the json template prior to creating the stack.  
+The replication solution is deployed to AWS using CloudFormation.  A CloudFormation preprocessor is used to minify the lambda function source code and inject it into the json template prior to stack creation.  
 
 ### Building the Template
 1. Clone the repository:  
