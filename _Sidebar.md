@@ -13,4 +13,4 @@
   - [Prefixes](https://github.com/Signiant/dynamodb-replication/wiki/API-:-Prefixes)
   - [Metrics](https://github.com/Signiant/dynamodb-replication/wiki/API-:-Metrics)
 - [To-Do](https://github.com/Signiant/dynamodb-replication/wiki/To-Do)  
-- [Related Tools](https://github.com/Signiant/dynamodb-replication/wiki/Useful-Tools)
+- [Related Tools](https://github.com/Signiant/dynamodb-replication/wiki/Related-Tools)
