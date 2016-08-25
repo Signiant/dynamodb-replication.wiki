@@ -12,7 +12,7 @@ Gets DynamoDB table data.  This function does a full table scan and returns the 
 Adds a new replication.  This function adds a new item to the controller table int the *VALIDATE_SOURCE* step.  
 
 ### tables/prefixes/delete.js &nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;&nbsp; [\[src\]](https://github.com/Signiant/dynamodb-replication/blob/master/lambda/api/tables/replications/delete.js)
-Deletes a replication.  This function updates the replication item in the controller table, setting its step to **STOP_REPLICATION**, thereby triggering the deletion process.  
+Deletes a replication.  This function updates the replication item in the controller table, setting its step to *STOP_REPLICATION*. 
 
 ### tables/prefixes/post.js &nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;&nbsp; [\[src\]](https://github.com/Signiant/dynamodb-replication/blob/master/lambda/api/tables/prefixes/post.js)
 Adds a new prefix to be replicated.  This function adds a new entry to the prefix table.
