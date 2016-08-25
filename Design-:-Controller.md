@@ -62,7 +62,7 @@ It will return successful unless there was a issue creating the table.
 
 _Note:_ The create replica function does _not_ copy table data
 ### Start Replication &nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;&nbsp; [\[src\]](https://github.com/Signiant/dynamodb-replication/blob/master/lambda/controller/start-replication/index.js)  
-The start replication adds an event source mapping for the source table to the Replicator function, allowing it to start reading from the stream and writing to the replica table.  It will return successfully unless there was an issue adding the event source mapping.
+The start replication adds an event source mapping for the source table to the Replicator function, allowing it to start reading from the stream and writing to the replica table.  It will return successfully unless there was an issue adding the event source mapping, setting the step to *REPLICATING* and the state to *ACTIVE*.
 
 *Note:* The replicator starts reading data from the oldest point in the stream (up to 24 hours), so data processed during the setup will not be missed.
 
