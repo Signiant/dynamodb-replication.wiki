@@ -3,12 +3,12 @@ WIP
 The Controller component is responsible for tracking which tables are being replicated, as well as handling the process behind adding and removing replications. It consists of a DynamoDB table and six lambda functions.  
 
 ## Diagram
-
+![Controller Diagram](https://raw.githubusercontent.com/wiki/Signiant/dynamodb-replication/img/Controller.png)
 ## Component Logic
 The controller DynamoDB table holds entries for each replication, identified by the name of the replicated table.  entry  by a row in the controller DynamoDB table, identified by the name of the replicated table. 
 
 Steps:
-* *VALIDATE_SOURCE*
+* *VALIDATE_SOURCE*s
 * *VALIDATE_REPLICA*
 * *CREATE_REPLICA*
 * *START_REPLICATION*
