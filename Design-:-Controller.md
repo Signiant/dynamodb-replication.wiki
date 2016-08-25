@@ -1,31 +1,40 @@
-WIP
-
-The Controller component is responsible for tracking which tables are being replicated, as well as handling the process behind adding and removing replications. It consists of a DynamoDB table and six lambda functions.  
+The Controller component is responsible for tracking which tables are being replicated, as well as handling the process of  adding and removing replications. It consists of a DynamoDB table and six lambda functions.  
 
 ## Diagram
-![Controller Diagram](https://raw.githubusercontent.com/wiki/Signiant/dynamodb-replication/img/Controller.png)
-## Component Logic
-The controller DynamoDB table holds entries for each replication, identified by the name of the replicated table.  entry  by a row in the controller DynamoDB table, identified by the name of the replicated table. 
+![Controller Diagram](https://raw.githubusercontent.com/wiki/Signiant/dynamodb-replication/img/Controller.png)  
 
-Steps:
-* *VALIDATE_SOURCE*s
+## Controller Table
+The controller DynamoDB table holds entries for each replication, identified by the name of the replicated table.  A table entry has 3 mandatory fields: *tableName*, *step*, and *state*.  The *step* field indicates a replications current place in the replication process.  It can hold one of the following 6 values:
+* *VALIDATE_SOURCE*
 * *VALIDATE_REPLICA*
 * *CREATE_REPLICA*
 * *START_REPLICATION*
 * *REPLICATING* *
 * *STOP_REPLICATION*  
+ 
+With the exception of *REPLICATING*, all of these steps are mapped to a lambda function which executes the required actions.  Once a table is set up and replicating, it remains in the *REPLICATING* state until it is stopped or removed.  
 
-States:
+The *state* field indicates the status of the replications current step.  It can be set to one of the following 5 values:
 * *PENDING*
 * *IN_PROGRESS*
 * *COMPLETE*
 * *FAILED*
-* *ACTIVE* *
+* *ACTIVE* *  
+
+The *REPLICATING* step can only be in the *ACTIVE* state.  It is also the only step that can enter this state.
 
 ## Functions  
 
 ### Controller &nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;&nbsp; [\[src\]](https://github.com/Signiant/dynamodb-replication/blob/master/lambda/controller/index.js)  
-The controller function will be invoked whenever an item is added, removed, or modified in the controller DynamoDB table, and acts depending on the values of the step and state fields in the new image.  
+The controller function will be invoked whenever an item is added, removed, or modified in the controller DynamoDB table, and acts depending on the value of it's current state.
+
+If the *state* is PENDING, the controller will invoke the lambda function mapped to the current *step*.  The replication item is updated depending on the function's response.  The *state* is set to *FAILED* if the function responds with an error, or fails to respond.  Otherwise, the *state* is set to *COMPLETE*.  Additionally, any key/value pairs set in the response will be added to the replication item, providing a means for storing and communicating data between steps.
+
+*Note:* A step function can explicitly set new *step* and/or *state* values in the response object.
+
+If the *state* is *COMPLETE*, the controller will move the replication to the next *step*, also setting the *state* back to pending.  This way, the controller will be invoked again to complete the next step.  If there is no more steps, the controller will instead delete the item, as the replication process is deemed complete.  
+
+If the *state* is *IN_PROGRESS*, *FAILED*, or *ACTIVE*, the controller takes no action.
 
 ### Validate Source &nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;&nbsp; [\[src\]](https://github.com/Signiant/dynamodb-replication/blob/master/lambda/controller/validate-source/index.js)  
 The validate source function checks to see if the source table is configured properly for replication.  
