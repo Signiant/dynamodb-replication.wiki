@@ -8,7 +8,7 @@
     - [Prefix](https://github.com/Signiant/dynamodb-replication/wiki/Design-:-Watcher-:-Prefix)
     - [Alarm](https://github.com/Signiant/dynamodb-replication/wiki/Design-:-Watcher-:-Alarm)
   - [API](https://github.com/Signiant/dynamodb-replication/wiki/Design-:-API)
-- [API](https://github.com/Signiant/dynamodb-replication/wiki/API)
+- [API Reference](https://github.com/Signiant/dynamodb-replication/wiki/API)
   - [Replications](https://github.com/Signiant/dynamodb-replication/wiki/API-:-Replications)
   - [Prefixes](https://github.com/Signiant/dynamodb-replication/wiki/API-:-Prefixes)
   - [Metrics](https://github.com/Signiant/dynamodb-replication/wiki/API-:-Metrics)
