@@ -1,7 +1,8 @@
 The API component provides the back end functions called by the API.  These functions provide a way to easily and safely manage the replication solution. 
 
-See the [API Reference](https://github.com/Signiant/dynamodb-replication/wiki/API-Reference) for information on using the APIs.
-The component structure is broken down into directories to match the api resources.
+See the [API Reference](https://github.com/Signiant/dynamodb-replication/wiki/API-Reference) for information on using the APIs.  
+
+The component structure is meant to match the api resources.
 
 ## Functions
 
