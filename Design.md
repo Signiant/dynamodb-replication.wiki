@@ -4,7 +4,7 @@ Each component is located within its own directory, with each .js file represent
 ## Diagram
 
 ![Component Design Diagram](https://raw.githubusercontent.com/wiki/Signiant/dynamodb-replication/img/Design.png)  
-###### Component interaction
+*High level component interaction*
 
 ## Components
 * [Replicator](https://github.com/Signiant/dynamodb-replication/wiki/Design-:-Replicator)
