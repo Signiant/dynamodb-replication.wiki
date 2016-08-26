@@ -1,4 +1,5 @@
-The watcher prefix component is responsible 
+The watcher prefix component is responsible for automatically adding and removing replications for prefixed dynamodb tables.  It consists of a DynamoDB table, two CloudWatch event rules, and three Lambda functions.
+
 ## Diagram
 ### Create and Remove Functions
 ![Watcher Prefix Create/Remove Diagram](https://raw.githubusercontent.com/wiki/Signiant/dynamodb-replication/img/WatcherPrefixCD.png)
