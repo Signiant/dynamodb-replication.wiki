@@ -8,9 +8,13 @@ The watcher prefix component is responsible for automatically adding and removin
 ![Watcher Prefix Init Diagram](https://raw.githubusercontent.com/wiki/Signiant/dynamodb-replication/img/WatcherPrefixInit.png)
 
 ## Functions 
-### Create &nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;&nbsp; [\[src\]](https://github.com/Signiant/dynamodb-replication/blob/master/lambda/watcher/prefix/create.js) 
+### Create &nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;&nbsp; [\[src\]](https://github.com/Signiant/dynamodb-replication/blob/master/lambda/watcher/prefix/create.js)  
+
+The create function is triggered by a CloudWatch event rule whenever a new DynamoDB table is created.  It compares the name of the newly created table to the contents of the prefix table.  If any of the prefixes match,  it creates a new replication for the table.  The new replication is created by adding a new item to the controller table in the VALIDATE_SOURCE step.  
 
 ### Delete &nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;&nbsp; [\[src\]](https://github.com/Signiant/dynamodb-replication/blob/master/lambda/watcher/prefix/delete.js) 
+  
+The delete function is triggered by a CloudWatch event rule whenever a DynamoDB table is deleted.  If the table is being replicated, it removes the replication.  The replication is removed by updating the item in the controller table (if it exists) to the STOP_REPLICATION step.  
 
 ### Init &nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;&nbsp; [\[src\]](https://github.com/Signiant/dynamodb-replication/blob/master/lambda/watcher/prefix/init.js) 
-The init function is run whenever a new prefix is added to the prefix table. It will find all existing tables matching the new prefix.  For each prefixed table, the init function constructs and posts a custom CloudWatch event to be picked up by the Create function.
+The init function is run whenever a new prefix is added to the prefix table. It queries dynamodb for a list of existing tables named with this prefix.  It then starts replication for any tables found.  To start the replication, the init function constructs and posts a mock CreateTable event to CloudWatch, triggering the CreateFunction to handle the rest.
