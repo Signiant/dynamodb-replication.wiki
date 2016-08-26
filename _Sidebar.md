@@ -1,6 +1,7 @@
 ## Table of Contents
 - [Home](https://github.com/Signiant/dynamodb-replication/wiki/)
 - [Setup](https://github.com/Signiant/dynamodb-replication/wiki/Setup)
+- [Managing Replications](https://github.com/Signiant/dynamodb-replication/wiki/Managing Replications)
 - [Design](https://github.com/Signiant/dynamodb-replication/wiki/Design)
   - [Replicator](https://github.com/Signiant/dynamodb-replication/wiki/Design-:-Replicator)
   - [Controller](https://github.com/Signiant/dynamodb-replication/wiki/Design-:-Controller)
