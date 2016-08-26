@@ -56,5 +56,19 @@ Required: No
 
 ### Sample response data
 ```json
-
+{
+  "Label": "RecordsProcessed",
+  "DataPoints": [
+    {
+      "Timestamp": "2016-08-26T04:34:00.000Z", 
+      "Sum": "104",
+      "Unit": "Count"
+    },
+    {
+      "Timestamp": "2016-08-26T06:44:00.000Z",
+      "Sum":129,
+      "Unit":"Count"
+    }
+  ]
+}
 ```
