@@ -26,3 +26,4 @@ When creating the CloudFormation stack, you will be prompted to enter values for
 * **DelayEndpointProtocol** - The type of endpoint delay notifications should be sent to
 * **DelayEndpoint** - The endpoint delay notifications should be sent to  
   
+Once the parameters are complete, continue through the rest of the prompts to deploy the stack.  Once the stack status is updated to *CREATE_COMPLETE*, you are ready to start replication!
