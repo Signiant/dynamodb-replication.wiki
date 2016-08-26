@@ -1,1 +1,1 @@
-# DynamoDB Replication
+This project aims to provide a full solution for replicating DynamoDB table data across regions in near real time.  This is achieved through the use of AWS Lambda and DynamoDB Table streams.  
