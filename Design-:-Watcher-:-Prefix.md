@@ -8,7 +8,7 @@ The watcher prefix component is responsible for automatically adding and removin
 ![Watcher Prefix Init Diagram](https://raw.githubusercontent.com/wiki/Signiant/dynamodb-replication/img/WatcherPrefixInit.png)
 
 ## Prefix Table
-The prefix dynamodb table holds items for each prefix being watched.  Replications will be automatically created and removed for tables that match any of the prefixes in these items as they are created and deleted.  When a new prefix is added to this table, replications will be automatically added for all matching tables that already exist.  
+The prefix dynamodb table holds items for each prefix being watched.  Replications will be automatically created and removed for tables that match any of the prefixes stored in this table.  Whenever a new prefix is added, replications will be automatically added for all matching tables that already exist.  Deleting a prefix has no effect on replications.
 
 ## Functions 
 ### Create &nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;&nbsp; [\[src\]](https://github.com/Signiant/dynamodb-replication/blob/master/lambda/watcher/prefix/create.js)  
