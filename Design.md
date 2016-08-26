@@ -2,7 +2,9 @@ The replication solution is broken down into a number of components. Each compon
 Each component is located within its own directory, with each .js file representing an individual lambda function.
 
 ## Diagram
-Below is a diagram depicting the high level component interaction
+
+![Component Design Diagram](https://raw.githubusercontent.com/wiki/Signiant/dynamodb-replication/img/Design.png)  
+###### Component interaction
 
 ## Components
 * [Replicator](https://github.com/Signiant/dynamodb-replication/wiki/Design-:-Replicator)
