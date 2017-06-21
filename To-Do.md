@@ -8,3 +8,4 @@ Future changes/features (out of the scope for v1)
 * Replicate table configuration changes (capacity, indexes, etc.)
 * Propogate changes to notification stack parameter group to existing alarms
 * Change directions (swap replica and master regions)
+* Investigate using step functions for controller logic (implemented before step functions were available)
