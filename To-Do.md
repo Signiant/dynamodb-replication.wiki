@@ -1,5 +1,5 @@
 Future changes/features (out of the scope for v1) 
-* Improve APIs (responses, status codes, proper authentication, etc)
+* Improve/Refactor APIs (responses, status codes, proper authentication, etc)
 * Expanded APIs - current APIs are MVP for the [replication console](https://github.com/Signiant/dynamodb-replication-console.git) to function
 * Built in (serverless?) table data copy
   * Scan table data to mock table stream?!?
