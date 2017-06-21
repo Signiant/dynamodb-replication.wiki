@@ -1,5 +1,6 @@
 Future changes/features (out of the scope for v1) 
-* Improve/Refactor APIs (responses, status codes, proper authentication, etc)
+* Improve APIs (responses, status codes, proper authentication, etc)
+* Rewrite metrics API (current endpoint is mostly just a way to access cloudwatch, not specific to our use)
 * Expanded APIs - current APIs are MVP for the [replication console](https://github.com/Signiant/dynamodb-replication-console.git) to function
 * Built in (serverless?) table data copy
   * Scan table data to mock table stream?!?
