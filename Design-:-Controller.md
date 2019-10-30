@@ -41,6 +41,7 @@ The validate source function checks to see if the source table is configured pro
 To be considered valid, the source table match must:  
 
 - Exist  
+- Not have a *global* tag set to *true* (this is to avoid replicating global tables)
 - Have streams enabled  
 - Have a stream view type of *NEW_AND_OLD_IMAGES*  
 
