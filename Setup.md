@@ -21,7 +21,7 @@ When creating the CloudFormation stack, you will be prompted to enter values for
 * **ApiName**  - The name for the API Gateway API
 * **ControllerTableName** - The name for the DynamoDB controller table
 * **PrefixTableName** - The name for the DynamoDB prefix table
-* **DelayTheshold** - An alarm will be triggered if replication delay is greater than or equal to this amount of time (in minutes)
+* **DelayThreshold** - An alarm will be triggered if replication delay is greater than or equal to this amount of time (in minutes)
 * **DelayNotifications** - Should notifications be sent when a replication falls too far behind (if set to false, ignore the next two parameters)
 * **DelayEndpointProtocol** - The type of endpoint delay notifications should be sent to
 * **DelayEndpoint** - The endpoint delay notifications should be sent to  
